@@ -1,2 +1,4 @@
-# discord-economy-bot
-ディスコの通貨のボット
+mkdir bot
+cd bot
+npm init -y
+npm install discord.js dotenv
